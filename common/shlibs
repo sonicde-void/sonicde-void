@@ -464,7 +464,7 @@ libphysfs.so.1 physfs-2.0.0_1
 libSDL_ttf-2.0.so.0 SDL_ttf-2.0.9_1
 libparted.so.2 libparted-3.1_1
 libparted-fs-resize.so.0 libparted-3.1_1
-libntfs-3g.so.90 ntfs-3g-2026.7.7_1
+libntfs-3g.so.92 ntfs-3g-2026.11.23_1
 libruby.so.3.4 ruby-3.4.5_1
 libada.so.3 ada-3.1.0_1
 librw.so.0 rankwidth-0.9_1
@@ -512,6 +512,12 @@ libicudata.so.78 libicu78-78_1
 libicutu.so.78 libicu78-78_1
 libicuuc.so.78 libicu78-78_1
 libicutest.so.78 libicu78-78_1
+libicuio.so.79 libicu79-79.1_1
+libicui18n.so.79 libicu79-79.1_1
+libicudata.so.79 libicu79-79.1_1
+libicutu.so.79 libicu79-79.1_1
+libicuuc.so.79 libicu79-79.1_1
+libicutest.so.79 libicu79-79.1_1
 libaspell.so.15 libaspell-0.60.8_2
 libpspell.so.15 libaspell-0.60.8_2
 libenchant-2.so.2 enchant2-2.2.3_1
@@ -572,10 +578,10 @@ libicalss.so.3 libical-3.0.4_1
 libicalss_cxx.so.3 libical-3.0.4_1
 libicalvcal.so.3 libical-3.0.4_1
 libical-glib.so.3 libical-3.0.4_1
-libcamel-1.2.so.64 evolution-data-server-3.46.0_1
+libcamel-1.2.so.67 evolution-data-server-3.60.2_1
 libebackend-1.2.so.11 evolution-data-server-3.46.0_1
 libebook-1.2.so.21 evolution-data-server-3.46.0_1
-libebook-contacts-1.2.so.4 evolution-data-server-3.46.0_1
+libebook-contacts-1.2.so.5 evolution-data-server-3.60.2_1
 libecal-2.0.so.3 evolution-data-server-3.52.0_1
 libedata-book-1.2.so.27 evolution-data-server-3.46.0_1
 libedataserver-1.2.so.27 evolution-data-server-3.46.0_1
@@ -1855,9 +1861,9 @@ libQt5SerialBus.so.5 qt5-serialbus-5.15.2_3
 libQt5SerialPort.so.5 qt5-serialport-5.15.2_3
 libQt5Svg.so.5 qt5-svg-5.15.2_3
 libQt5CLucene.so.5 qt5-tools-5.15.2_3
-libQt5Help.so.5 qt5-tools-5.15.2_3
-libQt5Designer.so.5 qt5-tools-5.15.2_3
-libQt5DesignerComponents.so.5 qt5-tools-5.15.2_3
+libQt5Help.so.5 qt5-help-5.15.11_6
+libQt5Designer.so.5 qt5-designer-5.15.11_6
+libQt5DesignerComponents.so.5 qt5-designer-5.15.11_6
 libQt5WaylandClient.so.5 qt5-wayland-5.15.2_3
 libQt5WaylandCompositor.so.5 qt5-wayland-5.15.2_3
 libQt5WebChannel.so.5 qt5-webchannel-5.15.2_3
@@ -2168,6 +2174,7 @@ libqtermwidget5.so.1 qtermwidget-1.0.0_1
 libqtermwidget6.so.2 qtermwidget-qt6-2.0.0_1
 libmd4c.so.0 libmd4c-0.4.8_1
 libmd4c-html.so.0 libmd4c-html-0.4.8_1
+libmd4qt.so.5.5 md4qt-5.5.0_1
 libQt6Core.so.6 qt6-core-6.11.2_1
 libQt_6_PRIVATE_API.6.11.2 qt6-core-6.11.2_1
 libQt6OpenGL.so.6 qt6-gui-6.11.2_1
@@ -2994,7 +3001,7 @@ libKDb3.so.4 kdb-3.1.0_1
 libKPropertyWidgets3.so.4 kproperty-3.1.0_1
 libKPropertyCore3.so.4 kproperty-3.1.0_1
 libKReport3.so.4 kreport-3.1.0_1
-libbotan-3.so.12 botan-3.12.0_1
+libbotan-3.so.14 botan-3.14.1_1
 libswipl.so.11 swi-prolog-11.0.0_1
 libpcre2-16.so.0 libpcre2-10.22_1
 libpcre2-32.so.0 libpcre2-10.22_1
@@ -4575,9 +4582,9 @@ libplayerctl.so.2 playerctl-2.4.1_1
 libwireplumber-0.5.so.0 wireplumber-0.5.2_1
 libjodycode.so.4 libjodycode-4.1.2_1
 libgsoapssl++-2.8.145.so gsoap-2.8.145_1
-libjxl.so.0.12 libjxl-0.12.0_1
-libjxl_cms.so.0.12 libjxl-0.12.0_1
-libjxl_threads.so.0.12 libjxl-0.12.0_1
+libjxl.so.0.13 libjxl-0.13.0_1
+libjxl_cms.so.0.13 libjxl-0.13.0_1
+libjxl_threads.so.0.13 libjxl-0.13.0_1
 libvmaf.so.3 vmaf-3.0.0_1
 liblc3.so.1 liblc3-1.0.3_1
 libmimalloc.so.3 mimalloc-3.4.1_1
