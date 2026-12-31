@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-runner'
 pkgname=sonic-frameworks-runner
-version=6.31.0
+version=6.33.0
 revision=1
 build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules sonic-frameworks-doctools qt6-tools qt6-base
@@ -14,7 +14,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-only, LGPL-3.0-only"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-runner"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-runner/archive/refs/tags/${version}.tar.gz"
-checksum=16d64b45897bf598b9dc794f13c0329b1c72760c8549573e9c3e4d1745009f5d
+checksum=5531ea792074cca5ea979a4f85e6308569b4e476ccd9ced91ec59e1df05350b5
 provides="kf6-krunner-${version}_${revision}"
 conflicts="kf6-krunner"
 replaces="kf6-krunner>=0"

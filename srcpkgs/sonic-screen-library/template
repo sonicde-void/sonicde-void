@@ -1,6 +1,6 @@
 # Template file for 'sonic-screen-library'
 pkgname=sonic-screen-library
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -13,7 +13,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-screen-library"
 distfiles="https://github.com/Sonic-DE/sonic-screen-library/archive/refs/tags/${version}.tar.gz"
-checksum=a34bb428686a6998c580f841ab5c498b59a5e57961ee88f45e448b6f63cc6617
+checksum=cc08a33b13eef181640a8457b34d84b6cd4dfb056417a2a6752a3defa5150a66
 conflicts="libkf6screen"
 provides="libkf6screen-${version}_${revision}"
 replaces="libkf6screen>=0"

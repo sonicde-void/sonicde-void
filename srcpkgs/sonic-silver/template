@@ -1,6 +1,6 @@
 # Template file for 'sonic-silver'
 pkgname=sonic-silver
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DBUILD_QT5=OFF"
@@ -16,4 +16,4 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-silver"
 distfiles="https://github.com/Sonic-DE/sonic-silver/archive/refs/tags/${version}.tar.gz"
-checksum=70e0575ab8d0336befa5ba4b427e3b78c7b262f1e6b203121dfb8b6f1d02d4e3
+checksum=198b243230dd5538211392e1930dba11a2c282783a32ffbfd86a85c83a843498

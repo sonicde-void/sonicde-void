@@ -1,6 +1,6 @@
 # Template file for 'sonic-system-stats'
 pkgname=sonic-system-stats
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
@@ -14,7 +14,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-system-stats"
 distfiles="https://github.com/Sonic-DE/sonic-system-stats/archive/refs/tags/${version}.tar.gz"
-checksum=b2d7f561d8dfa0b2e7ad274e10a69bafc9d9bce276107aba29cbb403502c3cec
+checksum=e3d14867a9568638a6909b9d3e9ce554b311ef5af80b1e5102ce2c505def0213
 provides="ksystemstats-${version}_${revision}"
 conflicts="ksystemstats"
 replaces="ksystemstats>=0"

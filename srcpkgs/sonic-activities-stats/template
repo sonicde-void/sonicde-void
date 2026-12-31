@@ -1,6 +1,6 @@
 # Template file for 'sonic-activities-stats'
 pkgname=sonic-activities-stats
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules qt6-base qt6-tools sonic-frameworks-settings"
@@ -11,7 +11,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-activities-stats"
 distfiles="https://github.com/Sonic-DE/sonic-activities-stats/archive/refs/tags/${version}.tar.gz"
-checksum=d16896b0872258e90c9ffabe3f9b77084b3af343434da34d1978338e9ce03cdc
+checksum=4cb1de59f1bb5b5852ae8e0de1c716aa498aa9a977dcdc15acb4b45071b04049
 provides="plasma-activities-stats-${version}_${revision}"
 conflicts="plasma-activities-stats"
 replaces="plasma-activities-stats>=0"

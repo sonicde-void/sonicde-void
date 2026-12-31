@@ -1,6 +1,6 @@
 # Template file for 'sonic-system-monitor'
 pkgname=sonic-system-monitor
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -18,7 +18,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-system-monitor"
 distfiles="https://github.com/Sonic-DE/sonic-system-monitor/archive/refs/tags/${version}.tar.gz"
-checksum=29c31582d46afe5580ababd7de7770588eefe876a5f7b9ec4ad717326b08afad
+checksum=bb0b64688de3c09de6fd115ed3fb2de314e6c1f4566f50cc668799fb05ae38ee
 provides="plasma-systemmonitor-${version}_${revision}"
 conflicts="plasma-systemmonitor"
 replaces="plasma-systemmonitor>=0"

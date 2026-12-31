@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-color-scheme'
 pkgname=sonic-frameworks-color-scheme
-version=6.31.0.1
+version=6.33.0
 revision=1
 build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
@@ -12,7 +12,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-color-scheme"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-color-scheme/archive/refs/tags/${version}.tar.gz"
-checksum=b1a5c9f9671bc24f5f1f71ae809a543b12d3a46ef547ec1c2c91978d140286f9
+checksum=c4869bccd9c75ea530771a564b1d8c1b38ff335f76a5e5aa73eb2fb67f3ea24d
 # transitive deps from sonic-frameworks-gui-addons, for build ordering
 makedepends+=" libpyside6-devel"
 provides="kf6-kcolorscheme-${version}_${revision}"

@@ -1,7 +1,7 @@
 # Template file for 'sonic-pulseaudio-library'
 pkgname=sonic-pulseaudio-library
-version=1.8.1
-revision=2
+version=1.9.0
+revision=1
 build_style=cmake
 configure_args="-DBUILD_WITH_QT6=ON"
 hostmakedepends="sonic-frameworks-cmake-modules qt6-base qt6-tools
@@ -12,7 +12,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-pulseaudio-library"
 distfiles="https://github.com/Sonic-DE/sonic-pulseaudio-library/archive/refs/tags/${version}.tar.gz"
-checksum=846740f81b8e33de1fe03f1f31fb1c22bad1690075058f065dfd4108cd323e68
+checksum=d51e359436ab30a6b78658f40515da66cd6cf580471bca7b8fed37cdea729202
 provides="pulseaudio-qt-${version}_${revision}"
 conflicts="pulseaudio-qt"
 replaces="pulseaudio-qt>=0"

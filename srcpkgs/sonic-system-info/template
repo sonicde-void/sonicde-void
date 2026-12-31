@@ -1,6 +1,6 @@
 # Template file for 'sonic-system-info'
 pkgname=sonic-system-info
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -22,7 +22,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-system-info"
 distfiles="https://github.com/Sonic-DE/sonic-system-info/archive/refs/tags/${version}.tar.gz"
-checksum=a8e7532668562e4d3f4b4d0526d64a7a832f2a3647fa4def0d6de7b648d2c0d2
+checksum=fb4f4b80875803a8f56bfda513e9bdeb02412f336b795fe4bf98fca367d5e13b
 provides="kinfocenter-${version}_${revision}"
 conflicts="kinfocenter"
 replaces="kinfocenter>=0"

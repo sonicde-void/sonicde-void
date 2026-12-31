@@ -1,7 +1,7 @@
 # Template file for 'sonic-frameworks-io-extras'
 pkgname=sonic-frameworks-io-extras
-version=26.08.3
-revision=2
+version=26.12.0
+revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DKF6_HOST_TOOLING=/usr/lib/cmake
  -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins
@@ -22,7 +22,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-io-extras"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-io-extras/archive/refs/tags/${version}.tar.gz"
-checksum=153e6864416c105d3ad89dbada721d0211a53624853278651a37b8c274d4b111
+checksum=e0dc28cb596a1d72f378acb892d18f8d0840e53636e8d5a7aa780afa997391f7
 provides="kio-extras-${version}_${revision}"
 conflicts="kio-extras"
 replaces="kio-extras>=0"

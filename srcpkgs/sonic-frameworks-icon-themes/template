@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-icon-themes'
 pkgname=sonic-frameworks-icon-themes
-version=6.31.0.1
+version=6.33.0
 revision=1
 build_style=cmake
 configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
@@ -16,7 +16,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-icon-themes"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-icon-themes/archive/refs/tags/${version}.tar.gz"
-checksum=efff90128665a5fe43cab271d68f605d26a354cd492e68a990d25c83be77fc81
+checksum=17ecda8f5bc54716697bb96bd2fbd8473374cb5dfa48704f12b119ad4249aa3a
 provides="kf6-kiconthemes-${version}_${revision}"
 conflicts="kf6-kiconthemes"
 replaces="kf6-kiconthemes>=0"

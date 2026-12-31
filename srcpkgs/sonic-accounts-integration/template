@@ -1,6 +1,6 @@
 # Template file for 'sonic-accounts-integration'
 pkgname=sonic-accounts-integration
-version=26.08.3
+version=26.12.0
 revision=1
 build_style=cmake
 configure_args="-DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -17,7 +17,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-accounts-integration"
 distfiles="https://github.com/Sonic-DE/sonic-accounts-integration/archive/refs/tags/${version}.tar.gz"
-checksum=d468c9fe121be79dbd4540ea34621e3720010e61b6c0161df6600f2fd591dd82
+checksum=5b2066ee156bfc58ffe7f051eec622a6d070b6a5e6f9345f213b9c4fd92eaa7c
 provides="kf6-kaccounts-integration-${version}_${revision}"
 conflicts="kf6-kaccounts-integration"
 replaces="kf6-kaccounts-integration>=0"

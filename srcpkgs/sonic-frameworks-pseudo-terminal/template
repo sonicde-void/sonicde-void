@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-pseudo-terminal'
 pkgname=sonic-frameworks-pseudo-terminal
-version=6.31.0
+version=6.33.0
 revision=1
 build_style=cmake
 configure_args="-DUTEMPTER_EXECUTABLE=/usr/lib/utempter/utempter"
@@ -12,7 +12,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-pseudo-terminal"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-pseudo-terminal/archive/refs/tags/${version}.tar.gz"
-checksum=0f61ac7a05a5d0382ebdef8b694bd5e29025de3b83cddd7dae96ba3f043f903a
+checksum=dec7a885010b1cb5edd43ae7246bffb14e2d498f4c87dba38ceca10b4da0edf7
 provides="kf6-kpty-${version}_${revision}"
 conflicts="kf6-kpty"
 replaces="kf6-kpty>=0"

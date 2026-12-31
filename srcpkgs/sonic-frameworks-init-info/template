@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-init-info'
 pkgname=sonic-frameworks-init-info
-version=6.31.0
+version=6.33.0
 revision=1
 build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules"
@@ -10,7 +10,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-only OR LGPL-3.0-only"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-init-info"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-init-info/archive/refs/tags/${version}.tar.gz"
-checksum=e901ddb2512d29a6cf41a602fb5704e1567b57b73971311c6812ff4396158513
+checksum=812ab8d7ba6a376bcc6447b82c97592d7b2351f2c22b9d5eb702dbb96c007c52
 
 sonic-frameworks-init-info-devel_package() {
     depends="sonic-frameworks-logging-devel qt6-base-devel ${sourcepkg}>=${version}_${revision}"

@@ -1,6 +1,6 @@
 # Template file for 'sonic-thunderbolt'
 pkgname=sonic-thunderbolt
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -15,7 +15,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-3.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-thunderbolt"
 distfiles="https://github.com/Sonic-DE/sonic-thunderbolt/archive/refs/tags/${version}.tar.gz"
-checksum=6be66f2d9c1b56a2108009152e3dcc43632bc6e6834faf306883fc852a63e39a
+checksum=33ade3e8e2d967a3c88c4dee46ca7f85db11211863206e7d714663f192cb40b7
 provides="plasma-thunderbolt-${version}_${revision}"
 conflicts="plasma-thunderbolt"
 replaces="plasma-thunderbolt>=0"

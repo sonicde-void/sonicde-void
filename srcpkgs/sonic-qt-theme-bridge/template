@@ -1,6 +1,6 @@
 # Template file for 'sonic-qt-theme-bridge'
 pkgname=sonic-qt-theme-bridge
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DBUILD_QT5=OFF -DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -17,7 +17,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-qt-theme-bridge"
 distfiles="https://github.com/Sonic-DE/sonic-qt-theme-bridge/archive/refs/tags/${version}.tar.gz"
-checksum=ddf30763ef64fbdd45d29af31d8e266203b452f467ed6a2e654f812b83480ab6
+checksum=f815eedfbf49e90a82fca7f47d41b9e7d9e5dbe69b63192af05b40c75af6b4f0
 provides="plasma-integration-${version}_${revision}"
 conflicts="plasma-integration"
 replaces="plasma-integration>=0"

@@ -1,6 +1,6 @@
 # Template file for 'sonic-vault'
 pkgname=sonic-vault
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -15,7 +15,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-vault"
 distfiles="https://github.com/Sonic-DE/sonic-vault/archive/refs/tags/${version}.tar.gz"
-checksum=f7e7073bca73342f152ddefc81e3179b85049626235b463262fc0151dc3721eb
+checksum=6701863e7763af9f9e5e696b5dd1ea1fc09751c3fd632f819583006c9828382b
 provides="plasma-vault-${version}_${revision}"
 conflicts="plasma-vault"
 replaces="plasma-vault>=0"

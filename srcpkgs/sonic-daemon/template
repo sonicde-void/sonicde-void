@@ -1,6 +1,6 @@
 # Template file for 'sonic-daemon'
 pkgname=sonic-daemon
-version=6.31.0
+version=6.33.0
 revision=1
 build_style=cmake
 configure_args="-DKF6_HOST_TOOLING=/usr/lib/cmake"
@@ -13,7 +13,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-daemon"
 distfiles="https://github.com/Sonic-DE/sonic-daemon/archive/refs/tags/${version}.tar.gz"
-checksum=b07d040a538fc95c470e9f905b393b8f56897887f70e79892b6735a2f7732303
+checksum=d24b9fbce021239370ac326720cb4a957065f6f10d8c0da23153431b45793d8b
 provides="kf6-kded-${version}_${revision}"
 conflicts="kf6-kded"
 replaces="kf6-kded>=0"

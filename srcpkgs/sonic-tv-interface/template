@@ -1,6 +1,6 @@
 # Template file for 'sonic-tv-interface'
 pkgname=sonic-tv-interface
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules qt6-base pkg-config qt6-declarative-host-tools
@@ -19,7 +19,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-2.0-or-later AND CC-BY-SA-4.0"
 homepage="https://github.com/Sonic-DE/sonic-tv-interface"
 distfiles="https://github.com/Sonic-DE/sonic-tv-interface/archive/refs/tags/${version}.tar.gz"
-checksum=c2b9ffc4e7c057ce2a8e08721b44fe1faae4196563dcce60edccb069fc90c2a0
+checksum=33a48ea89433bfbe38766c678e5392aae0d0ac0c77f0a99b4eadcd489eb104d1
 
 if [ "$XBPS_WORDSIZE$XBPS_WORDSIZE" != "64$XBPS_TARGET_WORDSIZE" ]; then
 	broken="no qt6-webengine"
