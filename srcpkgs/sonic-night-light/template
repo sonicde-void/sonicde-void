@@ -1,6 +1,6 @@
 # Template file for 'sonic-night-light'
 pkgname=sonic-night-light
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="
@@ -15,7 +15,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-night-light"
 distfiles="https://github.com/Sonic-DE/sonic-night-light/archive/refs/tags/${version}.tar.gz"
-checksum=74681886c4717e3516c2511393903a0c7689129e76c77ae5d674515296b0b065
+checksum=6a879870f6236bf488bc555dde82419b24c8f0a4f937c6d7bd8f9fc6bfbc86e1
 provides="knighttime-${version}_${revision}"
 conflicts="knighttime"
 replaces="knighttime>=0"

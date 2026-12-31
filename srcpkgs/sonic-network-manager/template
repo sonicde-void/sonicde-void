@@ -1,6 +1,6 @@
 # Template file for 'sonic-network-manager'
 pkgname=sonic-network-manager
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -25,7 +25,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-network-manager"
 distfiles="https://github.com/Sonic-DE/sonic-network-manager/archive/refs/tags/${version}.tar.gz"
-checksum=d10f07eb3ff8e66ce4c532a39bcaea03e34c4a29ef1e062185447e5cf66b3bbd
+checksum=cbb3320dcb3b8dabeba8a6d0a5d4c8440aff9daa91b974993dd265e9d0269c1e
 provides="plasma-nm-${version}_${revision}"
 conflicts="plasma-nm"
 replaces="plasma-nm>=0"

@@ -1,6 +1,6 @@
 # Template file for 'sonic-write-daemon'
 pkgname=sonic-write-daemon
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins"
@@ -11,7 +11,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-write-daemon"
 distfiles="https://github.com/Sonic-DE/sonic-write-daemon/archive/refs/tags/${version}.tar.gz"
-checksum=a5ff6e8a4e7c3718c8f7ce32939a267d0df51610e46c902a4a2348d4b54d7680
+checksum=2f9c183d1d62c908677134c3f4ca5a56f8561672d4e5a1c7f860dd9ff4da1592
 provides="kwrited-${version}_${revision}"
 conflicts="kwrited"
 replaces="kwrited>=0"

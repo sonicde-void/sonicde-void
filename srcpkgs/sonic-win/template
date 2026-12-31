@@ -1,6 +1,6 @@
 # Template file for 'sonic-win'
 pkgname=sonic-win
-version=6.8.2
+version=6.8.4.1
 revision=1
 build_style=cmake
 build_helper=qemu
@@ -27,7 +27,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-win"
 distfiles="https://github.com/Sonic-DE/sonic-win/archive/refs/tags/${version}.tar.gz"
-checksum=778876f16526f1f75c510445a30c3446cb2777e0711f398d1b3dd1240c9ee567
+checksum=9ec33e80bba6b5bd5180be2f616ce68ce3d6abfe6a031df19995af0a5b41325c
 makedepends+=" layer-shell-qt-devel sonic-screen-library-devel"
 provides="kwin-x11-${version}_${revision}"
 conflicts="kwin-x11"

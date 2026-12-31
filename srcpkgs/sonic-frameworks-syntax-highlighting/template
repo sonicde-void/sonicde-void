@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-syntax-highlighting'
 pkgname=sonic-frameworks-syntax-highlighting
-version=6.31.0
+version=6.33.0
 revision=1
 build_style=cmake
 configure_args="
@@ -15,7 +15,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-syntax-highlighting"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-syntax-highlighting/archive/refs/tags/${version}.tar.gz"
-checksum=7f4fae2e60d203de1fd24a77c709073bad2407aa7c198154a263c6caea6fcd91
+checksum=3c9844428b47311356fed536dba499a3296782ac53a5a5b3297b6a6f350d0c67
 provides="kf6-syntax-highlighting-${version}_${revision}"
 conflicts="kf6-syntax-highlighting"
 replaces="kf6-syntax-highlighting>=0"

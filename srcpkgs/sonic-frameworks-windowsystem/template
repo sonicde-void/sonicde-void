@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-windowsystem'
 pkgname=sonic-frameworks-windowsystem
-version=6.31.0.1
+version=6.33.0
 revision=1
 build_style=cmake
 configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
@@ -13,7 +13,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-only OR LGPL-3.0-only"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-windowsystem"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-windowsystem/archive/refs/tags/${version}.tar.gz"
-checksum=a289551299b5c756d9217aaa59c75b666b93ea774ae91887749ca803718f6eed
+checksum=ebc12cb768a97925b66a4b4263ddd05e4f336a0a2599379fc0b682139262772c
 provides="kf6-kwindowsystem-${version}_${revision}"
 conflicts="kf6-kwindowsystem"
 replaces="kf6-kwindowsystem>=0"

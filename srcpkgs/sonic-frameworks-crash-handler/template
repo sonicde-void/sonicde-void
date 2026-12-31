@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-crash-handler'
 pkgname=sonic-frameworks-crash-handler
-version=6.31.0.1
+version=6.33.0
 revision=1
 build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base "
@@ -10,7 +10,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-crash-handler"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-crash-handler/archive/refs/tags/${version}.tar.gz"
-checksum=823e9d2d353737e7d17f9b64037cdd4661862b46849593a5a91849eb128bf814
+checksum=115b682dd8cf6b69f6efc64c94c0274778fb993603b35b517024dd610b3fb25d
 provides="kf6-kcrash-${version}_${revision}"
 conflicts="kf6-kcrash"
 replaces="kf6-kcrash>=0"

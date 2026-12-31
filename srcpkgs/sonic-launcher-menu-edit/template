@@ -1,6 +1,6 @@
 # Template file for 'sonic-launcher-menu-edit'
 pkgname=sonic-launcher-menu-edit
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DKF6_HOST_TOOLING=/usr/lib/cmake"
@@ -14,7 +14,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-launcher-menu-edit"
 distfiles="https://github.com/Sonic-DE/sonic-launcher-menu-edit/archive/refs/tags/${version}.tar.gz"
-checksum=b8c1ed69f12dd94b3146978fc51da262959c93b004536c9e425618b9644eff21
+checksum=62244127d5dac6cad2e988994902e8d72cf206753ff8a5e458eae70f1f5dd2c3
 provides="kmenuedit-${version}_${revision}"
 conflicts="kmenuedit"
 replaces="kmenuedit>=0"

@@ -1,6 +1,6 @@
 # Template file for 'sonic-workspace-wallpapers'
 pkgname=sonic-workspace-wallpapers
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF"
@@ -10,7 +10,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-workspace-wallpapers"
 distfiles="https://github.com/Sonic-DE/sonic-workspace-wallpapers/archive/refs/tags/${version}.tar.gz"
-checksum=0b7a026d4c7bdff302bf48fc4f27ee530231f0a81302e006ab3ed3b6962b902c
+checksum=b904444ec93c6831502836698f0d74c470216045038c3910ea7fae4da9279454
 provides="sonic-workspace-wallpapers-${version}_${revision}"
 conflicts="sonic-workspace-wallpapers"
 replaces="sonic-workspace-wallpapers>=0"

@@ -1,6 +1,6 @@
 # Template file for 'sonic-screen'
 pkgname=sonic-screen
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -20,7 +20,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-screen"
 distfiles="https://github.com/Sonic-DE/sonic-screen/archive/refs/tags/${version}.tar.gz"
-checksum=18c699888476b0e854759faeec5d40120f4738de6b2bb1017ec0b7182d7efc12
+checksum=cc2d818785d7520197bf430b8a97ae71f354fb74daa008d4b6eec907929104c6
 provides="kscreen-${version}_${revision}"
 conflicts="kscreen"
 replaces="kscreen>=0"

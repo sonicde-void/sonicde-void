@@ -1,6 +1,6 @@
 # Template file for 'sonic-file-search-ui'
 pkgname=sonic-file-search-ui
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF
@@ -16,7 +16,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-2.0-or-later, LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-file-search-ui"
 distfiles="https://github.com/Sonic-DE/sonic-file-search-ui/archive/refs/tags/${version}.tar.gz"
-checksum=87ec80a46136edda336bec29b7132fa6e351a78a63eea8d8fc36a5c7af8fb0e4
+checksum=9aa7d197ea37a4af05f84a9d40d0b04af6bfe686cf878ec514ef351156cc0738
 provides="milou-${version}_${revision}"
 conflicts="milou"
 replaces="milou>=0"

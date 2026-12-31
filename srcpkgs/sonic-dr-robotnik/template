@@ -1,6 +1,6 @@
 # Template file for 'sonic-dr-robotnik'
 pkgname=sonic-dr-robotnik
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DCMAKE_DISABLE_FIND_PACKAGE_Systemd=ON -DBUILD_TESTING=OFF
@@ -20,4 +20,4 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-dr-robotnik"
 distfiles="https://github.com/Sonic-DE/sonic-dr-robotnik/archive/refs/tags/${version}.tar.gz"
-checksum=37618211879b038068912b43798ce90095c7f99da90ed87acd4f9d3c56af4cb4
+checksum=46bf1c385ed444b18743468d795667a63b3537921f3566879da434996b16f549

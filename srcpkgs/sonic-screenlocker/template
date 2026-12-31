@@ -1,6 +1,6 @@
 # Template file for 'sonic-screenlocker'
 pkgname=sonic-screenlocker
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -21,7 +21,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-screenlocker"
 distfiles="https://github.com/Sonic-DE/sonic-screenlocker/archive/refs/tags/${version}.tar.gz"
-checksum=c1ebbcdc458d312ab67eda81d83cdd229ca26ff4e74c5ab1c84cd86bcbad8423
+checksum=585f0bb0f47ab52d8efabd64bdd7e2ba236f404b55d81a44bf4bc6114e1b87ce
 provides="kscreenlocker-${version}_${revision}"
 conflicts="kscreenlocker"
 replaces="kscreenlocker>=0"

@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-modemmanager'
 pkgname=sonic-frameworks-modemmanager
-version=6.31.0.1
+version=6.33.0
 revision=1
 build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
@@ -12,7 +12,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-modemmanager"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-modemmanager/archive/refs/tags/${version}.tar.gz"
-checksum=8b72935ad188fa473d599629c2b9073e270f8e97ecc54328b31886335bbd8fa1
+checksum=b249c0c5da6d3bd2d6ddd19977b54b5613e7668e4c6a6b8c94773f39cb082687
 provides="kf6-modemmanager-qt-${version}_${revision}"
 conflicts="kf6-modemmanager-qt"
 replaces="kf6-modemmanager-qt>=0"

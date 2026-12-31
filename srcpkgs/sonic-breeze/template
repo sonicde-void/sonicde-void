@@ -1,6 +1,6 @@
 # Template file for 'sonic-breeze'
 pkgname=sonic-breeze
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DBUILD_QT5=OFF
@@ -18,7 +18,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="GPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-breeze"
 distfiles="https://github.com/Sonic-DE/sonic-breeze/archive/refs/tags/${version}.tar.gz"
-checksum=b131b77ca9d9bc15440b79fdee77df0a470e301408a26814169d5d9dba737c51
+checksum=67ee5f246cbc16cf8094772267896dc642d85e814af8677ef94f329883af02f0
 provides="breeze-${version}_${revision} breeze-icons-${version}_${revision}"
 conflicts="breeze breeze-qt6 breeze-icons"
 replaces="breeze>=0 breeze-qt6>=0 breeze-icons>=0"

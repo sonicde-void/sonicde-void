@@ -1,6 +1,6 @@
 # Template file for 'sonic-activities'
 pkgname=sonic-activities
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
@@ -15,7 +15,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-activities"
 distfiles="https://github.com/Sonic-DE/sonic-activities/archive/refs/tags/${version}.tar.gz"
-checksum=1bb76def12ac9330cdd9fefe4673649b05979c424d61384136a7e10ed4711f26
+checksum=3380ef1e4c48f6765f5dff81b63cbc294b690a1cd06283656c8278ac432b6b90
 provides="plasma-activities-${version}_${revision}"
 conflicts="plasma-activities"
 replaces="plasma-activities>=0"

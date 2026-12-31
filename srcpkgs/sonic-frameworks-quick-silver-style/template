@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-quick-silver-style'
 pkgname=sonic-frameworks-quick-silver-style
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
@@ -14,7 +14,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-quick-silver-style"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-quick-silver-style/archive/refs/tags/${version}.tar.gz"
-checksum=5d221548cda541a775e1ef4717ac8402f135da882f5216cf9d1fe4865b83d783
+checksum=2900fedef879c7a7b2ce521c6ea1f899641a294babdd2acb4a8751817a106f11
 provides="qqc2-breeze-style-${version}_${revision}"
 conflicts="qqc2-breeze-style"
 replaces="qqc2-breeze-style>=0"

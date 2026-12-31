@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-notification-settings'
 pkgname=sonic-frameworks-notification-settings
-version=6.31.0
+version=6.33.0
 revision=1
 build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
@@ -13,7 +13,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-notification-settings"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-notification-settings/archive/refs/tags/${version}.tar.gz"
-checksum=54c64f9725f1a7cded36da2328a83aaa4b34720fed32ea786c3022343c03f150
+checksum=e9ce131a27eee45c02e941d33c200eb186c55828b82d903e4ad262b9f15b6cb4
 provides="kf6-knotifyconfig-${version}_${revision}"
 conflicts="kf6-knotifyconfig"
 replaces="kf6-knotifyconfig>=0"

@@ -1,6 +1,6 @@
 # Template file for 'sonic-keyboard'
 pkgname=sonic-keyboard
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
@@ -18,7 +18,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="(GPL-2.0-only OR GPL-3.0-only OR custom:LicenseRef-KDE-Accepted-GPL) AND GPL-3.0-or-later AND (LGPL-2.1-only OR LGPL-3.0-only OR custom:LicenseRef-KDE-Accepted-LGPL)"
 homepage="https://github.com/Sonic-DE/sonic-keyboard"
 distfiles="https://github.com/Sonic-DE/sonic-keyboard/archive/refs/tags/${version}.tar.gz"
-checksum=17acbd18da73ec23783e8b7920bafc40838e0233f53b0ee018cfd60c89da59ef
+checksum=29c48e20ce00479266d599319e86dd75606183b1c8dc28cc56a2c5fbb58e43d1
 provides="plasma-keyboard-${version}_${revision}"
 conflicts="plasma-keyboard"
 replaces="plasma-keyboard>=0"

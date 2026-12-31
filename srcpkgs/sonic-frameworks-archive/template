@@ -1,6 +1,6 @@
 # Template file for 'sonic-frameworks-archive'
 pkgname=sonic-frameworks-archive
-version=6.31.0
+version=6.33.0
 revision=1
 build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base pkg-config"
@@ -10,7 +10,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-archive"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-archive/archive/refs/tags/${version}.tar.gz"
-checksum=b0833f71ea7327525d5f197a750dcc1faeeb244ac33fba4222190d2ecc9d8e74
+checksum=87db241c469393f48fa93ecfae752448c23f48194fe0024b6c8ed2edbafbd89d
 provides="kf6-karchive-${version}_${revision}"
 conflicts="kf6-karchive"
 replaces="kf6-karchive>=0"

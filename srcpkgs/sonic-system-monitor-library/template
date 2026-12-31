@@ -1,6 +1,6 @@
 # Template file for 'sonic-system-monitor-library'
 pkgname=sonic-system-monitor-library
-version=6.8.2
+version=6.8.4
 revision=1
 build_style=cmake
 configure_args="-DBUILD_TESTING=OFF -DKF6_HOST_TOOLING=/usr/lib/cmake
@@ -19,7 +19,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-or-later"
 homepage="https://github.com/Sonic-DE/sonic-system-monitor-library"
 distfiles="https://github.com/Sonic-DE/sonic-system-monitor-library/archive/refs/tags/${version}.tar.gz"
-checksum=391709aebf8e9c997643935bd7d7fba2a6e62bfa4505210ab0895b90b8ad85df
+checksum=728721c7323a0ca6a2b03cc8af9d6e97f162fdb428f9e6f0065b89d4319006b9
 provides="libksysguard-${version}_${revision}"
 conflicts="libksysguard"
 replaces="libksysguard>=0"
