@@ -8,7 +8,7 @@ configure_args="$(vopt_bool python BUILD_PYTHON_BINDINGS)"
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base gettext
  $(vopt_if python "python3-build python3-setuptools shiboken6 llvm${_llvmver}")"
 makedepends="sonic-frameworks-internationalization-devel
- $(vopt_if python 'libshiboken6-devel libpyside6-devel python3-devel')"
+ $(vopt_if python 'libshiboken6-devel libpyside6-devel python3-devel') sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Physical units converter"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

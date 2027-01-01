@@ -7,7 +7,7 @@ configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
  -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins"
 hostmakedepends="doxygen qt6-tools qt6-base qt6-declarative-host-tools pkg-config sonic-frameworks-cmake-modules"
 makedepends="libstdc++-devel libX11-devel libxcb-devel libXfixes-devel xcb-util-keysyms-devel
- qt6-base-private-devel qt6-declarative-devel"
+ qt6-base-private-devel qt6-declarative-devel AppStream-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Access to the windowing system (SonicDE framework fork)"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.0-only OR LGPL-3.0-only"

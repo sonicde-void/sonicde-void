@@ -9,7 +9,7 @@ hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
  qt6-declarative-host-tools gettext sonic-frameworks-settings sonic-frameworks-package"
 makedepends="sonic-frameworks-open-collab-devel sonic-frameworks-archive-devel sonic-frameworks-settings-devel
  sonic-frameworks-core-addons-devel sonic-frameworks-internationalization-devel sonic-frameworks-package-devel
- sonic-frameworks-widgets-addons-devel sonic-frameworks-feeds-devel"
+ sonic-frameworks-widgets-addons-devel sonic-frameworks-feeds-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Framework for downloading and sharing additional application data"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

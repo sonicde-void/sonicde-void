@@ -8,7 +8,7 @@ configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
 hostmakedepends="sonic-frameworks-cmake-modules qt6-base sonic-frameworks-settings qt6-declarative-host-tools"
 makedepends="sonic-frameworks-settings-devel sonic-frameworks-settings-ui-devel sonic-frameworks-gui-addons-devel
  sonic-frameworks-icon-themes-devel sonic-frameworks-quick-charts-devel sonic-frameworks-quick-ui-devel
- qt6-declarative-private-devel"
+ qt6-declarative-private-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Silver inspired QQC2 Style"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL"

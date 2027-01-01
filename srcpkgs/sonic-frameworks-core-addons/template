@@ -9,7 +9,7 @@ configure_args="-DBUILD_TESTING=OFF -DKDE_INSTALL_QMLDIR=lib/qt6/qml
 hostmakedepends="doxygen qt6-tools sonic-frameworks-cmake-modules
  $(vopt_if python "python3-build python3-setuptools shiboken6 llvm${_llvmver}")"
 makedepends="qt6-base-devel qt6-declarative-devel
- $(vopt_if python 'libshiboken6-devel libpyside6-devel python3-devel')"
+ $(vopt_if python 'libshiboken6-devel libpyside6-devel python3-devel') sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 depends="libgcc libstdc++"
 short_desc="Core Qt functionality extensions for SonicDE frameworks"
 maintainer="nerdyslacker <karyan40024@gmail.com>"

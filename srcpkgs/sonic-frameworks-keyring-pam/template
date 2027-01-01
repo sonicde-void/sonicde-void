@@ -5,7 +5,7 @@ revision=1
 build_style=cmake
 configure_args="-DKDE_INSTALL_LIBEXECDIR=libexec"
 hostmakedepends="sonic-frameworks-cmake-modules qt6-base qt6-tools pkg-config"
-makedepends="libgcrypt-devel pam-devel sonic-frameworks-keyring-devel"
+makedepends="libgcrypt-devel pam-devel sonic-frameworks-keyring-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 depends="socat pam"
 short_desc="PAM Integration for Sonic keyring"
 maintainer="nerdyslacker <karyan40024@gmail.com>"

@@ -13,7 +13,7 @@ makedepends="sonic-frameworks-archive-devel sonic-frameworks-auth-devel sonic-fr
  sonic-frameworks-ui-components-devel sonic-frameworks-spell-check-devel sonic-frameworks-syntax-highlighting-devel
  sonic-frameworks-text-widgets-devel qt6-speech-devel qt6-multimedia-devel
  qt6-speech-plugin-flite qt6-speech-plugin-mock qt6-speech-plugin-speechd
- editorconfig-devel"
+ editorconfig-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Full text editor component"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

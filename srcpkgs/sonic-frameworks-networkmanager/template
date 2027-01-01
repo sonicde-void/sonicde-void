@@ -6,7 +6,7 @@ build_style=cmake
 configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml"
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
  pkg-config qt6-declarative-host-tools"
-makedepends="qt6-declarative-devel NetworkManager-devel"
+makedepends="qt6-declarative-devel NetworkManager-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Qt wrapper for NetworkManager API"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

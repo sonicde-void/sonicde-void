@@ -6,7 +6,7 @@ build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
  sonic-frameworks-settings gettext"
 makedepends="sonic-frameworks-settings-devel sonic-frameworks-gui-addons-devel sonic-frameworks-internationalization-devel
- qt6-base-private-devel"
+ qt6-base-private-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Classes to read and interact with KColorScheme"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
