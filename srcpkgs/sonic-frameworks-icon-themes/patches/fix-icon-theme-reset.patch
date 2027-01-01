@@ -1,0 +1,32 @@
+Do not cache the Silver fallback theme name as user's selected icon theme.
+
+KIconTheme::current() is called during startup before the KDE platform theme
+updates QIcon::themeName(), so it sees the Silver fallback and caches it
+forever, ignoring kdeglobals. Skip the fallback value and read kdeglobals
+instead. Also clear the cached theme when KIconLoader refreshes.
+
+--- a/src/kicontheme.cpp
++++ b/src/kicontheme.cpp
+@@ -886,7 +886,11 @@
+         // a good theme there.
+         theme = QIcon::themeName();
+     }
+-    if (theme.isEmpty() || theme == QLatin1String("hicolor")) {
++    // QIcon::themeName() falls back to the fallback theme until the platform
++    // theme initializes it. Do not cache the fallback as the user's theme.
++    const QString fallbackTheme = QIcon::fallbackThemeName();
++    if (theme.isEmpty() || theme == QLatin1String("hicolor")
++        || (!fallbackTheme.isEmpty() && theme == fallbackTheme)) {
+         // Still no theme, try config with kdeglobals.
+         KConfigGroup cg(KSharedConfig::openConfig(), "Icons");
+         theme = cg.readEntry("Theme", QStringLiteral("silver"));
+--- a/src/kiconloader.cpp
++++ b/src/kiconloader.cpp
+@@ -383,6 +383,7 @@
+         // TODO KF6 this should be done in the Plasma QPT
+         QIconLoader::instance()->updateSystemTheme();
+     }
++    KIconTheme::reconfigure();
+ 
+     q->newIconLoader();
+     mIconAvailability.clear();
