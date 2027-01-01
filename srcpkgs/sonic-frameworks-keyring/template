@@ -5,11 +5,11 @@ revision=1
 build_style=cmake
 configure_args="-DKF6_HOST_TOOLING=/usr/lib/cmake"
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
- gettext sonic-frameworks-doctools sonic-frameworks-settings pkg-config"
+ gettext sonic-frameworks-doctools sonic-frameworks-settings pkg-config dbus"
 makedepends="sonic-frameworks-settings-devel sonic-frameworks-core-addons-devel sonic-frameworks-crash-handler-devel
  sonic-frameworks-windowsystem-devel sonic-frameworks-color-scheme-devel sonic-frameworks-dbus-devel
  sonic-frameworks-notifications-devel sonic-frameworks-widgets-addons-devel sonic-frameworks-doctools-devel
- gpgmepp-devel sonic-crypto-library-devel libgcrypt-devel libsecret-devel"
+ gpgmepp-devel sonic-crypto-library-devel libgcrypt-devel libsecret-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Safe desktop-wide storage for passwords"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

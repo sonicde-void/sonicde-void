@@ -10,7 +10,7 @@ hostmakedepends="doxygen qt6-tools qt6-base sonic-frameworks-cmake-modules
  $(vopt_if python "shiboken6 python3-build python3-setuptools llvm${_llvmver}")
  pkg-config qt6-declarative-host-tools"
 makedepends="libX11-devel qt6-declarative-devel qt6-base-private-devel
- $(vopt_if python 'libshiboken6-devel libpyside6-devel python3-devel')"
+ $(vopt_if python 'libshiboken6-devel libpyside6-devel python3-devel') sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 depends="sonic-frameworks-gui-addons-geo-uri-handler"
 short_desc="GUI helper components and utilities for SonicDE frameworks"
 maintainer="nerdyslacker <karyan40024@gmail.com>"

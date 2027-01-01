@@ -6,7 +6,7 @@ build_style=cmake
 configure_args="-DUTEMPTER_EXECUTABLE=/usr/lib/utempter/utempter"
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
  gettext"
-makedepends="sonic-frameworks-core-addons-devel sonic-frameworks-internationalization-devel libutempter-devel"
+makedepends="sonic-frameworks-core-addons-devel sonic-frameworks-internationalization-devel libutempter-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Interfacing with pseudo terminal devices"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

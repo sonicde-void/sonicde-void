@@ -8,7 +8,7 @@ configure_args="-DBUILD_TESTING=OFF -DKF6_HOST_TOOLING=/usr/lib/cmake
  -DKDE_INSTALL_LIBEXECDIR=libexec"
 hostmakedepends="pkg-config gettext qt6-base qt6-shadertools qt6-tools qt6-declarative-host-tools intltool
  sonic-frameworks-settings sonic-frameworks-settings-utils sonic-frameworks-package sonic-frameworks-doctools
- sonic-frameworks-cmake-modules sonic-frameworks-auth-tools"
+ sonic-frameworks-cmake-modules sonic-frameworks-auth-tools noto-fonts-emoji"
 makedepends="sonic-frameworks-file-search-devel sonic-frameworks-bookmarks-devel sonic-frameworks-settings-utils-devel
  sonic-frameworks-text-codec-devel sonic-frameworks-autocomplete-devel  sonic-frameworks-settings-devel
  sonic-frameworks-settings-ui-devel sonic-frameworks-crash-handler-devel sonic-frameworks-dbus-devel

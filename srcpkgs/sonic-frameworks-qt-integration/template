@@ -11,7 +11,7 @@ hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base gettext
 makedepends="sonic-frameworks-color-scheme-devel sonic-frameworks-settings-devel
  sonic-frameworks-internationalization-devel sonic-frameworks-icon-themes-devel
  sonic-frameworks-addons-downloader-devel sonic-frameworks-notifications-devel
- sonic-frameworks-widgets-addons-devel sonic-frameworks-package-devel"
+ sonic-frameworks-widgets-addons-devel sonic-frameworks-package-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Framework to integrate applications with a KDE Workspace"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

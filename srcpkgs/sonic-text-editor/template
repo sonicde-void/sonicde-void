@@ -1,0 +1,52 @@
+# Template file for 'sonic-text-editor'
+pkgname=sonic-text-editor
+version=26.12.0.1
+revision=1
+build_style=cmake
+configure_args="-DBUILD_TESTING=OFF"
+hostmakedepends="sonic-frameworks-cmake-modules pkg-config gettext qt6-tools qt6-base
+ sonic-frameworks-settings sonic-frameworks-doctools"
+makedepends="sonic-frameworks-data-models-devel sonic-frameworks-addons-downloader-devel
+ sonic-frameworks-text-editor-devel sonic-frameworks-user-feedback-devel sonic-frameworks-doctools-devel
+ sonic-frameworks-internationalization-devel sonic-frameworks-core-addons-devel sonic-frameworks-gui-addons-devel
+ sonic-frameworks-crash-handler-devel sonic-frameworks-icon-themes-devel sonic-frameworks-dbus-devel
+ sonic-frameworks-windowsystem-devel sonic-frameworks-widgets-addons-devel sonic-frameworks-settings-devel
+ sonic-frameworks-archive-devel kf6-threadweaver-devel qt6-base-private-devel KDSingleApplication"
+depends="hicolor-icon-theme"
+short_desc="Sonic Text editor"
+maintainer="nerdyslacker <karyan40024@gmail.com>"
+license="GPL-3.0-or-later, LGPL-2.0-or-later, GPL-2.0-or-later"
+homepage="https://github.com/Sonic-DE/sonic-text-editor"
+distfiles="https://github.com/Sonic-DE/sonic-text-editor/archive/refs/tags/${version}.tar.gz"
+checksum=3ed6f2d53d61a1e7ff5fe2674c6925d66b7708592120f21f123379a6f07fdb34
+provides="kate-${version}_${revision}"
+conflicts="kate"
+replaces="kate>=0"
+
+sonic-text-editor-library_package() {
+    provides="libkate-${version}_${revision}"
+    conflicts="libkate"
+    replaces="libkate>=0"
+	short_desc+=" - libraries"
+	pkg_install() {
+		vmove usr/lib/libkateprivate.so.*
+	}
+}
+
+sonic-write_package() {
+    provides="kwrite-${version}_${revision}"
+    conflicts="kwrite"
+    replaces="kwrite>=0"    
+	short_desc+=" - sonic-write"
+	pkg_install() {
+		vmove usr/bin/kwrite
+		vmove usr/share/applications/org.kde.kwrite.desktop
+		vmove usr/share/metainfo/org.kde.kwrite.appdata.xml
+		for f in ${DESTDIR}/usr/share/doc/HTML/*/kwrite; do
+			vmove ${f#$DESTDIR}
+		done
+		for f in ${DESTDIR}/usr/share/icons/hicolor/*/apps/kwrite.*; do
+			vmove ${f#$DESTDIR}
+		done
+	}
+}

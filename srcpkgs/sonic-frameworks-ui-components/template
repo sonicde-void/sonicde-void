@@ -6,7 +6,7 @@ build_style=cmake
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
  gettext sonic-frameworks-settings"
 makedepends="sonic-frameworks-settings-devel sonic-frameworks-core-addons-devel sonic-frameworks-internationalization-devel
- sonic-frameworks-io-devel sonic-frameworks-xml-gui-devel"
+ sonic-frameworks-io-devel sonic-frameworks-xml-gui-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Plugin framework for user interface components"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

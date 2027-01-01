@@ -7,7 +7,7 @@ configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
  -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins"
 hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base pkg-config
  plasma-wayland-protocols"
-makedepends="libXScrnSaver-devel qt6-base-private-devel"
+makedepends="libXScrnSaver-devel qt6-base-private-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Framework for detection and notification of device idle time"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

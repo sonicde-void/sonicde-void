@@ -6,15 +6,17 @@ build_style=cmake
 configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
  -DKF6_HOST_TOOLING=/usr/lib/cmake
  -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins
- -DKDE_INSTALL_LIBEXECDIR=libexec"
+ -DKDE_INSTALL_LIBEXECDIR=libexec
+ -DBUILD_TESTING=OFF"
 hostmakedepends="doxygen gettext qt6-tools qt6-base sonic-frameworks-cmake-modules
  sonic-frameworks-doctools sonic-frameworks-auth-tools"
 makedepends="sonic-frameworks-archive-devel sonic-frameworks-bookmarks-devel sonic-frameworks-color-scheme-devel sonic-frameworks-autocomplete-devel
- sonic-frameworks-settings-devel sonic-frameworks-crash-handler-devel sonic-frameworks-dbus-devel sonic-frameworks-internationalization-devel sonic-frameworks-icon-themes-devel
- sonic-frameworks-data-views-devel sonic-frameworks-progress-ui-devel sonic-frameworks-app-info-devel sonic-frameworks-keyring-devel sonic-frameworks-widgets-addons-devel
- sonic-daemon-devel sonic-frameworks-device-integration-devel libstdc++-devel libxml2-devel libxslt-devel qt6-qt5compat-devel
- qt6-tools-devel acl-devel qt6-base-private-devel sonic-frameworks-core-addons-devel
- sonic-frameworks-gui-addons-devel sonic-frameworks-windowsystem-devel sonic-frameworks-doctools-devel"
+ sonic-frameworks-settings-devel sonic-frameworks-crash-handler-devel sonic-frameworks-dbus-devel sonic-frameworks-internationalization-devel
+ sonic-frameworks-icon-themes-devel sonic-frameworks-data-views-devel sonic-frameworks-progress-ui-devel sonic-frameworks-app-info-devel
+ sonic-frameworks-keyring-devel sonic-frameworks-widgets-addons-devel sonic-daemon-devel sonic-frameworks-device-integration-devel libstdc++-devel
+ libxml2-devel libxslt-devel qt6-qt5compat-devel qt6-tools-devel acl-devel qt6-base-private-devel sonic-frameworks-core-addons-devel
+ sonic-frameworks-gui-addons-devel sonic-frameworks-windowsystem-devel sonic-frameworks-doctools-devel sonic-frameworks-logging-devel
+ sonic-frameworks-ipc-devel"
 depends="util-linux-libs"
 short_desc="Resource and network access abstraction layer for SonicDE"
 maintainer="nerdyslacker <karyan40024@gmail.com>"

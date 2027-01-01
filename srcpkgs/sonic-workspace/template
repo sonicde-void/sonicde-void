@@ -9,7 +9,7 @@ configure_args="-DBUILD_TESTING=OFF -DKDE_INSTALL_QMLDIR=lib/qt6/qml
 hostmakedepends="iso-codes pkg-config gettext qt6-base qt6-tools qt6-declarative-host-tools
  qt6-shadertools sonic-frameworks-settings-utils sonic-frameworks-settings sonic-frameworks-package
  SPIRV-Tools sonic-frameworks-cmake-modules sonic-frameworks-doctools sonic-frameworks-windowsystem
- sonic-frameworks-auth-tools"
+ sonic-frameworks-auth-tools sonic-polkit-agent"
 makedepends="accountsservice-devel AppStream-qt-devel dbus-devel fontconfig-devel freetype-devel libglib-devel icu-devel sonic-frameworks-archive-devel
  sonic-frameworks-bookmarks-devel sonic-frameworks-settings-utils-devel sonic-frameworks-color-scheme-devel sonic-frameworks-autocomplete-devel
  sonic-frameworks-settings-devel sonic-frameworks-settings-ui-devel sonic-frameworks-crash-handler-devel sonic-frameworks-dbus-devel sonic-frameworks-qml-bridge-devel

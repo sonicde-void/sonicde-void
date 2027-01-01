@@ -7,7 +7,7 @@ hostmakedepends="sonic-frameworks-cmake-modules qt6-tools qt6-base
  gettext sonic-frameworks-settings"
 makedepends="sonic-frameworks-autocomplete-devel sonic-frameworks-settings-devel sonic-frameworks-settings-ui-devel
  qt6-speech-devel qt6-multimedia-devel qt6-speech-plugin-flite
- qt6-speech-plugin-mock qt6-speech-plugin-speechd sonic-frameworks-spell-check-devel"
+ qt6-speech-plugin-mock qt6-speech-plugin-speechd sonic-frameworks-spell-check-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 short_desc="Text editing widgets"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"

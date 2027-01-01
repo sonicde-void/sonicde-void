@@ -15,7 +15,7 @@ makedepends="qcoro-qt6-devel sonic-frameworks-archive-devel sonic-frameworks-set
  libplist-devel KDSoap-devel libtirpc-devel libopenexr-devel taglib-devel sonic-exiv2-library-devel libnfs-devel
  libproxy-devel qt6-svg-devel qt6-base-private-devel sonic-frameworks-notifications-devel kdsoap-ws-discovery-client-devel
  libstdc++-devel libXcursor-devel qt6-qt5compat-devel sonic-activities-devel sonic-frameworks-core-addons-devel
- sonic-frameworks-doctools-devel sonic-frameworks-io-devel sonic-frameworks-gui-addons-devel"
+ sonic-frameworks-doctools-devel sonic-frameworks-io-devel sonic-frameworks-gui-addons-devel sonic-frameworks-logging-devel sonic-frameworks-ipc-devel"
 depends="ripgrep-all smbclient"
 short_desc="Extended I/O components for SonicDE frameworks (kio-extras replacement)"
 maintainer="nerdyslacker <karyan40024@gmail.com>"
