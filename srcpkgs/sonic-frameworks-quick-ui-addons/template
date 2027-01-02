@@ -1,7 +1,7 @@
 # Template file for 'sonic-frameworks-quick-ui-addons'
 pkgname=sonic-frameworks-quick-ui-addons
-version=1.13.1
-revision=2
+version=1.16.1
+revision=1
 build_style=cmake
 configure_args="-DKDE_INSTALL_QMLDIR=lib/qt6/qml
  -DBUILD_TESTING=OFF -DBUILD_QCH=ON"
@@ -19,7 +19,7 @@ maintainer="nerdyslacker <karyan40024@gmail.com>"
 license="LGPL-2.1-or-later"
 homepage="https://github.com/Sonic-DE/sonic-frameworks-quick-ui-addons"
 distfiles="https://github.com/Sonic-DE/sonic-frameworks-quick-ui-addons/archive/refs/tags/${version}.tar.gz"
-checksum=6a0950b7d3fe75760883577d913aa96d78848676a741cc3fd34f8088228d3f1a
+checksum=f114107002681e6fa92963d0402815f2a6762a6002e657a21d0fa1c1b1c296eb
 provides="kirigami-addons-${version}_${revision}"
 conflicts="kirigami-addons"
 replaces="kirigami-addons>=0"
